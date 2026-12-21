@@ -3507,6 +3507,89 @@
         "unsafe_text": 0,
         "merged_by_alias": 7113
       }
+    },
+    {
+      "packVersion": "2026.12.21",
+      "generatedAt": "2026-12-21T00:52:06Z",
+      "zipSha256": "952d093e1f6f93cb8ffe8e59000e1f263d682eb23cf807a9454f31f0d5399cb5",
+      "zipBytes": 1210896,
+      "candidateSha256": "05efa4808b8a1dc0fe5df6438a3dc84f2e0e6f94369a4822ffdac26f6057cf30",
+      "counts": {
+        "python": 8478,
+        "nuget": 5746,
+        "node.js": 8730
+      },
+      "sources": [
+        "Records are derived from the GitHub Advisory Database (https://github.com/advisories), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via OSV (https://osv.dev). Modified: Dependa kept only some records and fields, merged records that share aliases, calculated severity and other values, and removed invisible characters from titles. These are not the original data. No endorsement by GitHub is implied. Provided as is, without warranties.",
+        "Records are derived from the PyPI Advisory Database (https://github.com/pypa/advisory-database), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), via OSV (https://osv.dev). Modified: Dependa kept only some records and fields, merged records that share aliases, calculated severity and other values, and removed invisible characters from titles. These are not the original data. No endorsement by the PyPI Advisory Database maintainers is implied. Provided as is, without warranties.",
+        "Records are obtained via OSV (https://osv.dev). OSV lists its data sources and their licenses at https://google.github.io/osv.dev/data/. Modified: Dependa kept only some records and fields, merged records that share aliases, calculated severity and other values, and removed invisible characters from titles. These are not the original data. No endorsement by OSV or the original data providers is implied. Provided as is, without warranties."
+      ],
+      "reviewResult": "passed",
+      "reviewRecord": "automatic publish gate, run 59",
+      "published": true,
+      "publishedAt": "2026-12-21T00:54:27Z",
+      "gate": {
+        "verdict": "publish",
+        "firstPublish": false,
+        "items": [
+          {
+            "item": "origin",
+            "result": "pass"
+          },
+          {
+            "item": "zipShape",
+            "result": "pass"
+          },
+          {
+            "item": "manifest",
+            "result": "pass"
+          },
+          {
+            "item": "version",
+            "result": "pass"
+          },
+          {
+            "item": "count",
+            "result": "pass"
+          },
+          {
+            "item": "removedIds",
+            "result": "pass"
+          },
+          {
+            "item": "rangeAndFix",
+            "result": "pass"
+          },
+          {
+            "item": "severityLowered",
+            "result": "pass"
+          },
+          {
+            "item": "idsAndRecords",
+            "result": "pass"
+          },
+          {
+            "item": "text",
+            "result": "pass"
+          },
+          {
+            "item": "sources",
+            "result": "pass"
+          },
+          {
+            "item": "sha256",
+            "result": "pass"
+          }
+        ]
+      },
+      "excluded": {
+        "not_in_source": 239340,
+        "withdrawn": 1125,
+        "no_supported_package": 0,
+        "undecidable_range": 11,
+        "unsafe_text": 0,
+        "merged_by_alias": 7113
+      }
     }
   ],
   "maxCountResets": []
